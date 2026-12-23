@@ -1,0 +1,1531 @@
+{
+  "generated": "2026-12-23",
+  "dataset": "hsw_ph3_06",
+  "severity": "FAT",
+  "nace_r2": "TOTAL",
+  "sex": "T",
+  "age": "TOTAL",
+  "unit": "NR",
+  "panel": {
+    "n_rows": 335,
+    "n_countries": 31,
+    "years": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "by_year": {
+      "2014": {
+        "n_countries": 31,
+        "total_n": 3938,
+        "median_country_total": 52.0,
+        "n_flag_b": 0,
+        "n_flag_u": 0,
+        "n_flag_any": 0
+      },
+      "2015": {
+        "n_countries": 31,
+        "total_n": 3998,
+        "median_country_total": 49.0,
+        "n_flag_b": 0,
+        "n_flag_u": 0,
+        "n_flag_any": 0
+      },
+      "2016": {
+        "n_countries": 31,
+        "total_n": 3717,
+        "median_country_total": 45.0,
+        "n_flag_b": 0,
+        "n_flag_u": 0,
+        "n_flag_any": 0
+      },
+      "2017": {
+        "n_countries": 31,
+        "total_n": 3637,
+        "median_country_total": 43.0,
+        "n_flag_b": 3,
+        "n_flag_u": 0,
+        "n_flag_any": 3
+      },
+      "2018": {
+        "n_countries": 31,
+        "total_n": 3672,
+        "median_country_total": 45.0,
+        "n_flag_b": 0,
+        "n_flag_u": 0,
+        "n_flag_any": 0
+      },
+      "2019": {
+        "n_countries": 30,
+        "total_n": 3499,
+        "median_country_total": 40.0,
+        "n_flag_b": 1,
+        "n_flag_u": 0,
+        "n_flag_any": 1
+      },
+      "2020": {
+        "n_countries": 30,
+        "total_n": 3447,
+        "median_country_total": 41.0,
+        "n_flag_b": 29,
+        "n_flag_u": 0,
+        "n_flag_any": 29
+      },
+      "2021": {
+        "n_countries": 30,
+        "total_n": 3423,
+        "median_country_total": 39.0,
+        "n_flag_b": 0,
+        "n_flag_u": 0,
+        "n_flag_any": 0
+      },
+      "2022": {
+        "n_countries": 30,
+        "total_n": 3376,
+        "median_country_total": 40.5,
+        "n_flag_b": 1,
+        "n_flag_u": 0,
+        "n_flag_any": 1
+      },
+      "2023": {
+        "n_countries": 30,
+        "total_n": 3407,
+        "median_country_total": 45.0,
+        "n_flag_b": 2,
+        "n_flag_u": 0,
+        "n_flag_any": 2
+      },
+      "2024": {
+        "n_countries": 30,
+        "total_n": 3451,
+        "median_country_total": 40.0,
+        "n_flag_b": 0,
+        "n_flag_u": 0,
+        "n_flag_any": 0
+      }
+    },
+    "n_country_years_flag_b": 36,
+    "n_country_years_flag_u": 0,
+    "b_cells_by_year_country": {
+      "2017": 30,
+      "2019": 10,
+      "2020": 290,
+      "2022": 10,
+      "2023": 20
+    },
+    "u_cells_by_year_country": {},
+    "country_b_cells_total": 360,
+    "country_u_cells_total": 0,
+    "all_geo_b_cells_total": 370,
+    "all_geo_u_cells_total": 50,
+    "all_geo_p_cells_total": 0,
+    "all_geo_flags_by_year_flag": {
+      "2014_u": 10,
+      "2017_b": 30,
+      "2018_u": 20,
+      "2019_b": 10,
+      "2019_u": 20,
+      "2020_b": 300,
+      "2022_b": 10,
+      "2023_b": 20
+    },
+    "y2020_countries_with_b": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "EL",
+      "ES",
+      "FR",
+      "HR",
+      "HU",
+      "IE",
+      "IS",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+    ],
+    "y2020_countries_without_b": [
+      "FI"
+    ]
+  },
+  "unknown_share_by_year": {
+    "2014": {
+      "n_countries": 31,
+      "median": 0.0727,
+      "q1": 0.0103,
+      "q3": 0.2917,
+      "min": 0.0,
+      "max": 1.0,
+      "n_gt_10pct": 14,
+      "n_gt_25pct": 9,
+      "n_gt_50pct": 6
+    },
+    "2015": {
+      "n_countries": 31,
+      "median": 0.0921,
+      "q1": 0.0094,
+      "q3": 0.3443,
+      "min": 0.0,
+      "max": 1.0,
+      "n_gt_10pct": 13,
+      "n_gt_25pct": 8,
+      "n_gt_50pct": 7
+    },
+    "2016": {
+      "n_countries": 31,
+      "median": 0.0437,
+      "q1": 0.0,
+      "q3": 0.2372,
+      "min": 0.0,
+      "max": 1.0,
+      "n_gt_10pct": 11,
+      "n_gt_25pct": 8,
+      "n_gt_50pct": 5
+    },
+    "2017": {
+      "n_countries": 31,
+      "median": 0.1017,
+      "q1": 0.0123,
+      "q3": 0.3676,
+      "min": 0.0,
+      "max": 1.0,
+      "n_gt_10pct": 16,
+      "n_gt_25pct": 10,
+      "n_gt_50pct": 6
+    },
+    "2018": {
+      "n_countries": 31,
+      "median": 0.0625,
+      "q1": 0.0,
+      "q3": 0.2757,
+      "min": 0.0,
+      "max": 1.0,
+      "n_gt_10pct": 12,
+      "n_gt_25pct": 10,
+      "n_gt_50pct": 3
+    },
+    "2019": {
+      "n_countries": 30,
+      "median": 0.0619,
+      "q1": 0.0,
+      "q3": 0.2529,
+      "min": 0.0,
+      "max": 1.0,
+      "n_gt_10pct": 12,
+      "n_gt_25pct": 8,
+      "n_gt_50pct": 4
+    },
+    "2020": {
+      "n_countries": 30,
+      "median": 0.0299,
+      "q1": 0.0,
+      "q3": 0.1857,
+      "min": 0.0,
+      "max": 1.0,
+      "n_gt_10pct": 9,
+      "n_gt_25pct": 5,
+      "n_gt_50pct": 3
+    },
+    "2021": {
+      "n_countries": 30,
+      "median": 0.0473,
+      "q1": 0.0,
+      "q3": 0.2167,
+      "min": 0.0,
+      "max": 1.0,
+      "n_gt_10pct": 11,
+      "n_gt_25pct": 5,
+      "n_gt_50pct": 3
+    },
+    "2022": {
+      "n_countries": 30,
+      "median": 0.0387,
+      "q1": 0.0,
+      "q3": 0.1707,
+      "min": 0.0,
+      "max": 1.0,
+      "n_gt_10pct": 10,
+      "n_gt_25pct": 5,
+      "n_gt_50pct": 4
+    },
+    "2023": {
+      "n_countries": 30,
+      "median": 0.0356,
+      "q1": 0.0,
+      "q3": 0.129,
+      "min": 0.0,
+      "max": 1.0,
+      "n_gt_10pct": 9,
+      "n_gt_25pct": 4,
+      "n_gt_50pct": 3
+    },
+    "2024": {
+      "n_countries": 30,
+      "median": 0.0083,
+      "q1": 0.0,
+      "q3": 0.2145,
+      "min": 0.0,
+      "max": 1.0,
+      "n_gt_10pct": 13,
+      "n_gt_25pct": 6,
+      "n_gt_50pct": 3
+    }
+  },
+  "unknown_2023_by_country": {
+    "AT": {
+      "total": 121,
+      "known": 121,
+      "unknown": 0,
+      "unknown_share": 0.0
+    },
+    "BE": {
+      "total": 47,
+      "known": 40,
+      "unknown": 7,
+      "unknown_share": 0.1489
+    },
+    "BG": {
+      "total": 90,
+      "known": 90,
+      "unknown": 0,
+      "unknown_share": 0.0
+    },
+    "CH": {
+      "total": 48,
+      "known": 48,
+      "unknown": 0,
+      "unknown_share": 0.0
+    },
+    "CY": {
+      "total": 14,
+      "known": 14,
+      "unknown": 0,
+      "unknown_share": 0.0
+    },
+    "CZ": {
+      "total": 78,
+      "known": 0,
+      "unknown": 78,
+      "unknown_share": 1.0
+    },
+    "DE": {
+      "total": 403,
+      "known": 316,
+      "unknown": 87,
+      "unknown_share": 0.2159
+    },
+    "DK": {
+      "total": 32,
+      "known": 28,
+      "unknown": 4,
+      "unknown_share": 0.125
+    },
+    "EE": {
+      "total": 10,
+      "known": 10,
+      "unknown": 0,
+      "unknown_share": 0.0
+    },
+    "EL": {
+      "total": 60,
+      "known": 57,
+      "unknown": 3,
+      "unknown_share": 0.05
+    },
+    "ES": {
+      "total": 355,
+      "known": 355,
+      "unknown": 0,
+      "unknown_share": 0.0
+    },
+    "FI": {
+      "total": 27,
+      "known": 26,
+      "unknown": 1,
+      "unknown_share": 0.037
+    },
+    "FR": {
+      "total": 811,
+      "known": 635,
+      "unknown": 176,
+      "unknown_share": 0.217
+    },
+    "HR": {
+      "total": 43,
+      "known": 18,
+      "unknown": 25,
+      "unknown_share": 0.5814
+    },
+    "HU": {
+      "total": 61,
+      "known": 61,
+      "unknown": 0,
+      "unknown_share": 0.0
+    },
+    "IE": {
+      "total": 40,
+      "known": 36,
+      "unknown": 4,
+      "unknown_share": 0.1
+    },
+    "IS": {
+      "total": 1,
+      "known": 1,
+      "unknown": 0,
+      "unknown_share": 0.0
+    },
+    "IT": {
+      "total": 473,
+      "known": 283,
+      "unknown": 190,
+      "unknown_share": 0.4017
+    },
+    "LT": {
+      "total": 32,
+      "known": 32,
+      "unknown": 0,
+      "unknown_share": 0.0
+    },
+    "LU": {
+      "total": 12,
+      "known": 11,
+      "unknown": 1,
+      "unknown_share": 0.0833
+    },
+    "LV": {
+      "total": 28,
+      "known": 28,
+      "unknown": 0,
+      "unknown_share": 0.0
+    },
+    "MT": {
+      "total": 5,
+      "known": 5,
+      "unknown": 0,
+      "unknown_share": 0.0
+    },
+    "NL": {
+      "total": 31,
+      "known": 11,
+      "unknown": 20,
+      "unknown_share": 0.6452
+    },
+    "NO": {
+      "total": 36,
+      "known": 34,
+      "unknown": 2,
+      "unknown_share": 0.0556
+    },
+    "PL": {
+      "total": 168,
+      "known": 168,
+      "unknown": 0,
+      "unknown_share": 0.0
+    },
+    "PT": {
+      "total": 136,
+      "known": 129,
+      "unknown": 7,
+      "unknown_share": 0.0515
+    },
+    "RO": {
+      "total": 146,
+      "known": 141,
+      "unknown": 5,
+      "unknown_share": 0.0342
+    },
+    "SE": {
+      "total": 55,
+      "known": 55,
+      "unknown": 0,
+      "unknown_share": 0.0
+    },
+    "SI": {
+      "total": 21,
+      "known": 21,
+      "unknown": 0,
+      "unknown_share": 0.0
+    },
+    "SK": {
+      "total": 23,
+      "known": 20,
+      "unknown": 3,
+      "unknown_share": 0.1304
+    }
+  },
+  "merged_ex2020_main": {
+    "n_countries": 22,
+    "unknown_share": {
+      "n": 22,
+      "median": 0.0308,
+      "q1": 0.0085,
+      "q3": 0.0719,
+      "min": 0.0,
+      "max": 0.1918,
+      "mean": 0.0522
+    },
+    "share_known": {
+      "DEV_1": {
+        "n": 22,
+        "median": 0.0465,
+        "q1": 0.0369,
+        "q3": 0.0741,
+        "min": 0.0187,
+        "max": 0.1294,
+        "mean": 0.0557
+      },
+      "DEV_2": {
+        "n": 22,
+        "median": 0.0207,
+        "q1": 0.016,
+        "q3": 0.0279,
+        "min": 0.0,
+        "max": 0.0517,
+        "mean": 0.0219
+      },
+      "DEV_3": {
+        "n": 22,
+        "median": 0.1727,
+        "q1": 0.1522,
+        "q3": 0.2221,
+        "min": 0.0645,
+        "max": 0.2765,
+        "mean": 0.185
+      },
+      "DEV_4": {
+        "n": 22,
+        "median": 0.3388,
+        "q1": 0.2682,
+        "q3": 0.3903,
+        "min": 0.1986,
+        "max": 0.6081,
+        "mean": 0.3426
+      },
+      "DEV_5": {
+        "n": 22,
+        "median": 0.1977,
+        "q1": 0.1767,
+        "q3": 0.2163,
+        "min": 0.1348,
+        "max": 0.5088,
+        "mean": 0.2122
+      },
+      "DEV_6": {
+        "n": 22,
+        "median": 0.0613,
+        "q1": 0.0327,
+        "q3": 0.0803,
+        "min": 0.0073,
+        "max": 0.1682,
+        "mean": 0.0677
+      },
+      "DEV_7": {
+        "n": 22,
+        "median": 0.0057,
+        "q1": 0.0002,
+        "q3": 0.0098,
+        "min": 0.0,
+        "max": 0.0654,
+        "mean": 0.0109
+      },
+      "DEV_8": {
+        "n": 22,
+        "median": 0.0406,
+        "q1": 0.0235,
+        "q3": 0.0676,
+        "min": 0.0018,
+        "max": 0.2057,
+        "mean": 0.0565
+      },
+      "DEV_9": {
+        "n": 22,
+        "median": 0.0273,
+        "q1": 0.0077,
+        "q3": 0.0685,
+        "min": 0.0,
+        "max": 0.18,
+        "mean": 0.0476
+      }
+    },
+    "share_total": {
+      "DEV_1": {
+        "n": 22,
+        "median": 0.0453,
+        "q1": 0.0345,
+        "q3": 0.0719,
+        "min": 0.0169,
+        "max": 0.1294,
+        "mean": 0.0533
+      },
+      "DEV_2": {
+        "n": 22,
+        "median": 0.0203,
+        "q1": 0.0143,
+        "q3": 0.0264,
+        "min": 0.0,
+        "max": 0.0514,
+        "mean": 0.0209
+      },
+      "DEV_3": {
+        "n": 22,
+        "median": 0.1652,
+        "q1": 0.145,
+        "q3": 0.2124,
+        "min": 0.0625,
+        "max": 0.2717,
+        "mean": 0.1755
+      },
+      "DEV_4": {
+        "n": 22,
+        "median": 0.3166,
+        "q1": 0.2591,
+        "q3": 0.3654,
+        "min": 0.1718,
+        "max": 0.5891,
+        "mean": 0.3258
+      },
+      "DEV_5": {
+        "n": 22,
+        "median": 0.1843,
+        "q1": 0.1555,
+        "q3": 0.2082,
+        "min": 0.1301,
+        "max": 0.5088,
+        "mean": 0.2016
+      },
+      "DEV_6": {
+        "n": 22,
+        "median": 0.0589,
+        "q1": 0.0326,
+        "q3": 0.0784,
+        "min": 0.0072,
+        "max": 0.1525,
+        "mean": 0.0636
+      },
+      "DEV_7": {
+        "n": 22,
+        "median": 0.0055,
+        "q1": 0.0002,
+        "q3": 0.0094,
+        "min": 0.0,
+        "max": 0.0593,
+        "mean": 0.0102
+      },
+      "DEV_8": {
+        "n": 22,
+        "median": 0.0368,
+        "q1": 0.023,
+        "q3": 0.0656,
+        "min": 0.0018,
+        "max": 0.1986,
+        "mean": 0.0537
+      },
+      "DEV_9": {
+        "n": 22,
+        "median": 0.0249,
+        "q1": 0.0077,
+        "q3": 0.0623,
+        "min": 0.0,
+        "max": 0.1546,
+        "mean": 0.0433
+      }
+    },
+    "top_dev_counts": {
+      "DEV_4": 18,
+      "DEV_3": 2,
+      "DEV_5": 2
+    },
+    "top_share_known": {
+      "n": 22,
+      "median": 0.3534,
+      "q1": 0.2719,
+      "q3": 0.4058,
+      "min": 0.2138,
+      "max": 0.6081,
+      "mean": 0.3607
+    },
+    "top_share_total": {
+      "n": 22,
+      "median": 0.3291,
+      "q1": 0.2636,
+      "q3": 0.3852,
+      "min": 0.1949,
+      "max": 0.5891,
+      "mean": 0.3435
+    },
+    "criteria": {
+      "exclude_year": 2020,
+      "known_min": 20,
+      "unknown_share_max": 0.25
+    },
+    "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "DE",
+      "EE",
+      "ES",
+      "FI",
+      "HU",
+      "IE",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "UK"
+    ],
+    "excluded_countries": [
+      "CZ",
+      "DK",
+      "EL",
+      "FR",
+      "HR",
+      "IS",
+      "IT",
+      "NL",
+      "SK"
+    ],
+    "country_top": {
+      "AT": {
+        "known_n": 1128,
+        "unknown_share": 0.0044,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.3927,
+        "top_share_total": 0.391
+      },
+      "BE": {
+        "known_n": 489,
+        "unknown_share": 0.106,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.3006,
+        "top_share_total": 0.2687
+      },
+      "BG": {
+        "known_n": 881,
+        "unknown_share": 0.0,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.3587,
+        "top_share_total": 0.3587
+      },
+      "CH": {
+        "known_n": 542,
+        "unknown_share": 0.0055,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.4373,
+        "top_share_total": 0.4349
+      },
+      "CY": {
+        "known_n": 66,
+        "unknown_share": 0.0294,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.3788,
+        "top_share_total": 0.3676
+      },
+      "CZ": {
+        "known_n": 0,
+        "unknown_share": 1.0,
+        "top_dev": null,
+        "top_share_known": null,
+        "top_share_total": null
+      },
+      "DE": {
+        "known_n": 3501,
+        "unknown_share": 0.1845,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.4102,
+        "top_share_total": 0.3345
+      },
+      "DK": {
+        "known_n": 175,
+        "unknown_share": 0.5028,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.2686,
+        "top_share_total": 0.1335
+      },
+      "EE": {
+        "known_n": 141,
+        "unknown_share": 0.0342,
+        "top_dev": "DEV_3",
+        "top_share_known": 0.2553,
+        "top_share_total": 0.2466
+      },
+      "EL": {
+        "known_n": 224,
+        "unknown_share": 0.369,
+        "top_dev": "DEV_5",
+        "top_share_known": 0.3259,
+        "top_share_total": 0.2056
+      },
+      "ES": {
+        "known_n": 3449,
+        "unknown_share": 0.0006,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.4964,
+        "top_share_total": 0.4961
+      },
+      "FI": {
+        "known_n": 250,
+        "unknown_share": 0.1409,
+        "top_dev": "DEV_3",
+        "top_share_known": 0.252,
+        "top_share_total": 0.2165
+      },
+      "FR": {
+        "known_n": 4793,
+        "unknown_share": 0.3028,
+        "top_dev": "DEV_9",
+        "top_share_known": 0.3837,
+        "top_share_total": 0.2675
+      },
+      "HR": {
+        "known_n": 199,
+        "unknown_share": 0.4858,
+        "top_dev": "DEV_8",
+        "top_share_known": 0.2663,
+        "top_share_total": 0.137
+      },
+      "HU": {
+        "known_n": 767,
+        "unknown_share": 0.0229,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.3481,
+        "top_share_total": 0.3401
+      },
+      "IE": {
+        "known_n": 356,
+        "unknown_share": 0.0753,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.3624,
+        "top_share_total": 0.3351
+      },
+      "IS": {
+        "known_n": 9,
+        "unknown_share": 0.625,
+        "top_dev": "DEV_5",
+        "top_share_known": 0.4444,
+        "top_share_total": 0.1667
+      },
+      "IT": {
+        "known_n": 3166,
+        "unknown_share": 0.3754,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.5019,
+        "top_share_total": 0.3135
+      },
+      "LT": {
+        "known_n": 383,
+        "unknown_share": 0.0304,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.2794,
+        "top_share_total": 0.2709
+      },
+      "LU": {
+        "known_n": 107,
+        "unknown_share": 0.0932,
+        "top_dev": "DEV_5",
+        "top_share_known": 0.215,
+        "top_share_total": 0.1949
+      },
+      "LV": {
+        "known_n": 290,
+        "unknown_share": 0.0492,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.2138,
+        "top_share_total": 0.2033
+      },
+      "MT": {
+        "known_n": 57,
+        "unknown_share": 0.0,
+        "top_dev": "DEV_5",
+        "top_share_known": 0.5088,
+        "top_share_total": 0.5088
+      },
+      "NL": {
+        "known_n": 124,
+        "unknown_share": 0.6437,
+        "top_dev": "DEV_5",
+        "top_share_known": 0.879,
+        "top_share_total": 0.3132
+      },
+      "NO": {
+        "known_n": 316,
+        "unknown_share": 0.1918,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.3829,
+        "top_share_total": 0.3095
+      },
+      "PL": {
+        "known_n": 2210,
+        "unknown_share": 0.0362,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.2679,
+        "top_share_total": 0.2582
+      },
+      "PT": {
+        "known_n": 1216,
+        "unknown_share": 0.0617,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.3067,
+        "top_share_total": 0.2878
+      },
+      "RO": {
+        "known_n": 2042,
+        "unknown_share": 0.0276,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.2693,
+        "top_share_total": 0.2619
+      },
+      "SE": {
+        "known_n": 413,
+        "unknown_share": 0.0048,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.5617,
+        "top_share_total": 0.559
+      },
+      "SI": {
+        "known_n": 170,
+        "unknown_share": 0.0173,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.3294,
+        "top_share_total": 0.3237
+      },
+      "SK": {
+        "known_n": 244,
+        "unknown_share": 0.3351,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.2582,
+        "top_share_total": 0.1717
+      },
+      "UK": {
+        "known_n": 1240,
+        "unknown_share": 0.0312,
+        "top_dev": "DEV_4",
+        "top_share_known": 0.6081,
+        "top_share_total": 0.5891
+      }
+    }
+  },
+  "merged_with2020_main": {
+    "n_countries": 22,
+    "unknown_share": {
+      "n": 22,
+      "median": 0.0306,
+      "q1": 0.0078,
+      "q3": 0.0679,
+      "min": 0.0,
+      "max": 0.1944,
+      "mean": 0.051
+    },
+    "share_known": {
+      "DEV_1": {
+        "n": 22,
+        "median": 0.0469,
+        "q1": 0.0369,
+        "q3": 0.0726,
+        "min": 0.0175,
+        "max": 0.1311,
+        "mean": 0.0543
+      },
+      "DEV_2": {
+        "n": 22,
+        "median": 0.0214,
+        "q1": 0.015,
+        "q3": 0.0292,
+        "min": 0.0,
+        "max": 0.0562,
+        "mean": 0.0224
+      },
+      "DEV_3": {
+        "n": 22,
+        "median": 0.1732,
+        "q1": 0.1581,
+        "q3": 0.2177,
+        "min": 0.0645,
+        "max": 0.2941,
+        "mean": 0.1865
+      },
+      "DEV_4": {
+        "n": 22,
+        "median": 0.3317,
+        "q1": 0.267,
+        "q3": 0.4034,
+        "min": 0.1987,
+        "max": 0.6081,
+        "mean": 0.3451
+      },
+      "DEV_5": {
+        "n": 22,
+        "median": 0.1978,
+        "q1": 0.1819,
+        "q3": 0.2187,
+        "min": 0.1325,
+        "max": 0.4615,
+        "mean": 0.2109
+      },
+      "DEV_6": {
+        "n": 22,
+        "median": 0.0552,
+        "q1": 0.032,
+        "q3": 0.0806,
+        "min": 0.0069,
+        "max": 0.1842,
+        "mean": 0.0678
+      },
+      "DEV_7": {
+        "n": 22,
+        "median": 0.0055,
+        "q1": 0.0008,
+        "q3": 0.0097,
+        "min": 0.0,
+        "max": 0.0614,
+        "mean": 0.0107
+      },
+      "DEV_8": {
+        "n": 22,
+        "median": 0.0409,
+        "q1": 0.0224,
+        "q3": 0.0677,
+        "min": 0.0017,
+        "max": 0.1921,
+        "mean": 0.055
+      },
+      "DEV_9": {
+        "n": 22,
+        "median": 0.0258,
+        "q1": 0.0091,
+        "q3": 0.0734,
+        "min": 0.0,
+        "max": 0.1868,
+        "mean": 0.0473
+      }
+    },
+    "share_total": {
+      "DEV_1": {
+        "n": 22,
+        "median": 0.0456,
+        "q1": 0.0325,
+        "q3": 0.0705,
+        "min": 0.016,
+        "max": 0.1311,
+        "mean": 0.052
+      },
+      "DEV_2": {
+        "n": 22,
+        "median": 0.0212,
+        "q1": 0.0134,
+        "q3": 0.0277,
+        "min": 0.0,
+        "max": 0.0559,
+        "mean": 0.0214
+      },
+      "DEV_3": {
+        "n": 22,
+        "median": 0.1705,
+        "q1": 0.1486,
+        "q3": 0.2068,
+        "min": 0.0625,
+        "max": 0.2895,
+        "mean": 0.1774
+      },
+      "DEV_4": {
+        "n": 22,
+        "median": 0.3185,
+        "q1": 0.2599,
+        "q3": 0.3739,
+        "min": 0.1746,
+        "max": 0.5891,
+        "mean": 0.3284
+      },
+      "DEV_5": {
+        "n": 22,
+        "median": 0.1848,
+        "q1": 0.1584,
+        "q3": 0.2116,
+        "min": 0.1282,
+        "max": 0.4615,
+        "mean": 0.2006
+      },
+      "DEV_6": {
+        "n": 22,
+        "median": 0.0527,
+        "q1": 0.0318,
+        "q3": 0.0792,
+        "min": 0.0068,
+        "max": 0.168,
+        "mean": 0.0637
+      },
+      "DEV_7": {
+        "n": 22,
+        "median": 0.0051,
+        "q1": 0.0008,
+        "q3": 0.0094,
+        "min": 0.0,
+        "max": 0.056,
+        "mean": 0.0101
+      },
+      "DEV_8": {
+        "n": 22,
+        "median": 0.0366,
+        "q1": 0.0223,
+        "q3": 0.0658,
+        "min": 0.0017,
+        "max": 0.1859,
+        "mean": 0.0523
+      },
+      "DEV_9": {
+        "n": 22,
+        "median": 0.0235,
+        "q1": 0.009,
+        "q3": 0.0669,
+        "min": 0.0,
+        "max": 0.1619,
+        "mean": 0.0431
+      }
+    },
+    "top_dev_counts": {
+      "DEV_4": 19,
+      "DEV_3": 2,
+      "DEV_5": 1
+    },
+    "top_share_known": {
+      "n": 22,
+      "median": 0.3504,
+      "q1": 0.2727,
+      "q3": 0.408,
+      "min": 0.2193,
+      "max": 0.6081,
+      "mean": 0.3593
+    },
+    "top_share_total": {
+      "n": 22,
+      "median": 0.3297,
+      "q1": 0.2641,
+      "q3": 0.3927,
+      "min": 0.2,
+      "max": 0.5891,
+      "mean": 0.3423
+    },
+    "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "DE",
+      "EE",
+      "ES",
+      "FI",
+      "HU",
+      "IE",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "UK"
+    ]
+  },
+  "threshold_sensitivity": {
+    "unknown_share_max": {
+      "0.00": {
+        "n_countries": 2,
+        "share_known_median": {
+          "DEV_1": 0.0822,
+          "DEV_2": 0.019,
+          "DEV_3": 0.1502,
+          "DEV_4": 0.2934,
+          "DEV_5": 0.3469,
+          "DEV_6": 0.0655,
+          "DEV_7": 0.0125,
+          "DEV_8": 0.0286,
+          "DEV_9": 0.0017
+        },
+        "unknown_share_median": 0.0
+      },
+      "0.10": {
+        "n_countries": 18,
+        "share_known_median": {
+          "DEV_1": 0.0521,
+          "DEV_2": 0.0221,
+          "DEV_3": 0.1696,
+          "DEV_4": 0.3388,
+          "DEV_5": 0.1977,
+          "DEV_6": 0.0613,
+          "DEV_7": 0.0041,
+          "DEV_8": 0.0367,
+          "DEV_9": 0.0129
+        },
+        "unknown_share_median": 0.0285
+      },
+      "0.25": {
+        "n_countries": 22,
+        "share_known_median": {
+          "DEV_1": 0.0465,
+          "DEV_2": 0.0207,
+          "DEV_3": 0.1727,
+          "DEV_4": 0.3388,
+          "DEV_5": 0.1977,
+          "DEV_6": 0.0613,
+          "DEV_7": 0.0057,
+          "DEV_8": 0.0406,
+          "DEV_9": 0.0273
+        },
+        "unknown_share_median": 0.0308
+      },
+      "0.30": {
+        "n_countries": 22,
+        "share_known_median": {
+          "DEV_1": 0.0465,
+          "DEV_2": 0.0207,
+          "DEV_3": 0.1727,
+          "DEV_4": 0.3388,
+          "DEV_5": 0.1977,
+          "DEV_6": 0.0613,
+          "DEV_7": 0.0057,
+          "DEV_8": 0.0406,
+          "DEV_9": 0.0273
+        },
+        "unknown_share_median": 0.0308
+      },
+      "0.50": {
+        "n_countries": 27,
+        "share_known_median": {
+          "DEV_1": 0.0447,
+          "DEV_2": 0.0204,
+          "DEV_3": 0.1696,
+          "DEV_4": 0.3067,
+          "DEV_5": 0.191,
+          "DEV_6": 0.0638,
+          "DEV_7": 0.0059,
+          "DEV_8": 0.0414,
+          "DEV_9": 0.0251
+        },
+        "unknown_share_median": 0.0362
+      }
+    },
+    "known_min": {
+      "10": {
+        "n_countries": 22,
+        "share_known_median": {
+          "DEV_1": 0.0465,
+          "DEV_2": 0.0207,
+          "DEV_3": 0.1727,
+          "DEV_4": 0.3388,
+          "DEV_5": 0.1977,
+          "DEV_6": 0.0613,
+          "DEV_7": 0.0057,
+          "DEV_8": 0.0406,
+          "DEV_9": 0.0273
+        },
+        "unknown_share_median": 0.0308
+      },
+      "20": {
+        "n_countries": 22,
+        "share_known_median": {
+          "DEV_1": 0.0465,
+          "DEV_2": 0.0207,
+          "DEV_3": 0.1727,
+          "DEV_4": 0.3388,
+          "DEV_5": 0.1977,
+          "DEV_6": 0.0613,
+          "DEV_7": 0.0057,
+          "DEV_8": 0.0406,
+          "DEV_9": 0.0273
+        },
+        "unknown_share_median": 0.0308
+      },
+      "50": {
+        "n_countries": 22,
+        "share_known_median": {
+          "DEV_1": 0.0465,
+          "DEV_2": 0.0207,
+          "DEV_3": 0.1727,
+          "DEV_4": 0.3388,
+          "DEV_5": 0.1977,
+          "DEV_6": 0.0613,
+          "DEV_7": 0.0057,
+          "DEV_8": 0.0406,
+          "DEV_9": 0.0273
+        },
+        "unknown_share_median": 0.0308
+      },
+      "100": {
+        "n_countries": 20,
+        "share_known_median": {
+          "DEV_1": 0.0465,
+          "DEV_2": 0.0211,
+          "DEV_3": 0.1813,
+          "DEV_4": 0.3388,
+          "DEV_5": 0.1897,
+          "DEV_6": 0.0629,
+          "DEV_7": 0.006,
+          "DEV_8": 0.0406,
+          "DEV_9": 0.0412
+        },
+        "unknown_share_median": 0.0327
+      }
+    }
+  },
+  "flag_sensitivity": {
+    "excl_2020_drop_flag_b": {
+      "n_countries": 22,
+      "share_known_median": {
+        "DEV_1": 0.0465,
+        "DEV_2": 0.0207,
+        "DEV_3": 0.1727,
+        "DEV_4": 0.3388,
+        "DEV_5": 0.1897,
+        "DEV_6": 0.0613,
+        "DEV_7": 0.0057,
+        "DEV_8": 0.0413,
+        "DEV_9": 0.0278
+      },
+      "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CH",
+        "CY",
+        "DE",
+        "EE",
+        "ES",
+        "FI",
+        "HU",
+        "IE",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SI",
+        "UK"
+      ]
+    },
+    "excl_2020_drop_flag_any": {
+      "n_countries": 22,
+      "share_known_median": {
+        "DEV_1": 0.0465,
+        "DEV_2": 0.0207,
+        "DEV_3": 0.1727,
+        "DEV_4": 0.3388,
+        "DEV_5": 0.1897,
+        "DEV_6": 0.0613,
+        "DEV_7": 0.0057,
+        "DEV_8": 0.0413,
+        "DEV_9": 0.0278
+      },
+      "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "CH",
+        "CY",
+        "DE",
+        "EE",
+        "ES",
+        "FI",
+        "HU",
+        "IE",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SI",
+        "UK"
+      ]
+    }
+  },
+  "single_2023_main": {
+    "n_countries": 21,
+    "countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "DE",
+      "DK",
+      "EL",
+      "ES",
+      "FI",
+      "FR",
+      "HU",
+      "IE",
+      "LT",
+      "LV",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK"
+    ],
+    "share_known_median": {
+      "DEV_1": 0.0385,
+      "DEV_2": 0.0094,
+      "DEV_3": 0.1875,
+      "DEV_4": 0.3077,
+      "DEV_5": 0.2,
+      "DEV_6": 0.0656,
+      "DEV_7": 0.0,
+      "DEV_8": 0.0357,
+      "DEV_9": 0.0316
+    },
+    "top_dev_counts": {
+      "DEV_4": 12,
+      "DEV_6": 1,
+      "DEV_3": 3,
+      "DEV_5": 4,
+      "DEV_9": 1
+    }
+  },
+  "eu27_2023": {
+    "TOTAL": 3322,
+    "known": 2711,
+    "unknown_share": 0.1839,
+    "shares_total": {
+      "DEV_1": 0.0334,
+      "DEV_2": 0.012,
+      "DEV_3": 0.1246,
+      "DEV_4": 0.2703,
+      "DEV_5": 0.1556,
+      "DEV_6": 0.065,
+      "DEV_7": 0.0199,
+      "DEV_8": 0.0394,
+      "DEV_9": 0.0957
+    }
+  },
+  "asserts": {
+    "n": 20,
+    "failed": [],
+    "passed": 20,
+    "items": [
+      {
+        "name": "EU27 2023 FAT TOTAL = 3322",
+        "ok": true
+      },
+      {
+        "name": "EU27 2023 unknown share = 0.184",
+        "ok": true
+      },
+      {
+        "name": "EU27 2023 DEV_3 share matches feasibility",
+        "ok": true
+      },
+      {
+        "name": "EU27 2023 DEV_4 share matches feasibility",
+        "ok": true
+      },
+      {
+        "name": "EU27 2023 DEV_5 share matches feasibility",
+        "ok": true
+      },
+      {
+        "name": "2023 countries = 30",
+        "ok": true
+      },
+      {
+        "name": "unknown 2023 median = 0.0356 (metadata)",
+        "ok": true
+      },
+      {
+        "name": "unknown 2023 CZ = 1.0",
+        "ok": true
+      },
+      {
+        "name": "unknown 2023 NL = 0.6452",
+        "ok": true
+      },
+      {
+        "name": "unknown 2023 HR = 0.5814",
+        "ok": true
+      },
+      {
+        "name": "2020 b flags = 300 (all geo, incl EU27_2020)",
+        "ok": true
+      },
+      {
+        "name": "total flagged cells = 420 (all geo)",
+        "ok": true
+      },
+      {
+        "name": "country-level b cells total = 360",
+        "ok": true
+      },
+      {
+        "name": "country-level u cells total = 0",
+        "ok": true
+      },
+      {
+        "name": "2020 country b = 290 (29 countries), FI is the only country without b",
+        "ok": true
+      },
+      {
+        "name": "335 country-year rows",
+        "ok": true
+      },
+      {
+        "name": "31 countries",
+        "ok": true
+      },
+      {
+        "name": "no negative unknown",
+        "ok": true
+      },
+      {
+        "name": "main sample non-empty and <= 31",
+        "ok": true
+      },
+      {
+        "name": "all main-sample countries have unknown_share <= 0.25",
+        "ok": true
+      }
+    ]
+  }
+}
