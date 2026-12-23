@@ -1,0 +1,334 @@
+{
+  "manuscript": "Manuscript_draft_v0.1.md",
+  "generated_by": "make_figures.py",
+  "Figure1": {
+    "kind": "flow_diagram",
+    "data": "results_stage2.json (panel counts, merged_ex2020_main)",
+    "nodes": {
+      "country_years": 335,
+      "countries": 31,
+      "excluded_2020_country_years": 30,
+      "pooled_country_years": 305,
+      "main_countries": 22,
+      "excluded_countries": 9
+    }
+  },
+  "Figure2": {
+    "kind": "annual_distribution",
+    "data": "results_stage2.json (unknown_share_by_year)",
+    "years": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "median_pct": [
+      7.27,
+      9.21,
+      4.37,
+      10.17,
+      6.25,
+      6.19,
+      2.99,
+      4.73,
+      3.87,
+      3.56,
+      0.83
+    ],
+    "q1_pct": [
+      1.03,
+      0.94,
+      0.0,
+      1.23,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "q3_pct": [
+      29.17,
+      34.43,
+      23.72,
+      36.76,
+      27.57,
+      25.29,
+      18.57,
+      21.67,
+      17.07,
+      12.9,
+      21.45
+    ],
+    "n_gt_25pct": [
+      9,
+      8,
+      8,
+      10,
+      10,
+      8,
+      5,
+      5,
+      5,
+      4,
+      6
+    ],
+    "n_gt_50pct": [
+      6,
+      7,
+      5,
+      6,
+      3,
+      4,
+      3,
+      3,
+      4,
+      3,
+      3
+    ],
+    "n_countries": [
+      31,
+      31,
+      31,
+      31,
+      31,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30
+    ]
+  },
+  "Figure3": {
+    "kind": "category_distribution",
+    "data": "results_stage2.json (merged_ex2020_main.share_known)",
+    "categories": [
+      "DEV_4",
+      "DEV_5",
+      "DEV_3",
+      "DEV_6",
+      "DEV_1",
+      "DEV_8",
+      "DEV_9",
+      "DEV_2",
+      "DEV_7"
+    ],
+    "median_pct": [
+      33.88,
+      19.77,
+      17.27,
+      6.13,
+      4.65,
+      4.06,
+      2.73,
+      2.07,
+      0.57
+    ],
+    "q1_pct": [
+      26.82,
+      17.67,
+      15.22,
+      3.27,
+      3.69,
+      2.35,
+      0.77,
+      1.6,
+      0.02
+    ],
+    "q3_pct": [
+      39.03,
+      21.63,
+      22.21,
+      8.03,
+      7.41,
+      6.76,
+      6.85,
+      2.79,
+      0.98
+    ]
+  },
+  "Figure4": {
+    "kind": "denominator_comparison",
+    "data": "results_stage2.json (merged_ex2020_main.country_top)",
+    "rows": [
+      {
+        "country": "BG",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 0.0,
+        "known_share_pct": 35.87,
+        "total_share_pct": 35.87
+      },
+      {
+        "country": "MT",
+        "leading_category": "DEV_5",
+        "unknown_share_pct": 0.0,
+        "known_share_pct": 50.88,
+        "total_share_pct": 50.88
+      },
+      {
+        "country": "ES",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 0.06,
+        "known_share_pct": 49.64,
+        "total_share_pct": 49.61
+      },
+      {
+        "country": "AT",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 0.44,
+        "known_share_pct": 39.27,
+        "total_share_pct": 39.1
+      },
+      {
+        "country": "SE",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 0.48,
+        "known_share_pct": 56.17,
+        "total_share_pct": 55.9
+      },
+      {
+        "country": "CH",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 0.55,
+        "known_share_pct": 43.73,
+        "total_share_pct": 43.49
+      },
+      {
+        "country": "SI",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 1.73,
+        "known_share_pct": 32.94,
+        "total_share_pct": 32.37
+      },
+      {
+        "country": "HU",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 2.29,
+        "known_share_pct": 34.81,
+        "total_share_pct": 34.01
+      },
+      {
+        "country": "RO",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 2.76,
+        "known_share_pct": 26.93,
+        "total_share_pct": 26.19
+      },
+      {
+        "country": "CY",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 2.94,
+        "known_share_pct": 37.88,
+        "total_share_pct": 36.76
+      },
+      {
+        "country": "LT",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 3.04,
+        "known_share_pct": 27.94,
+        "total_share_pct": 27.09
+      },
+      {
+        "country": "UK",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 3.12,
+        "known_share_pct": 60.81,
+        "total_share_pct": 58.91
+      },
+      {
+        "country": "EE",
+        "leading_category": "DEV_3",
+        "unknown_share_pct": 3.42,
+        "known_share_pct": 25.53,
+        "total_share_pct": 24.66
+      },
+      {
+        "country": "PL",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 3.62,
+        "known_share_pct": 26.79,
+        "total_share_pct": 25.82
+      },
+      {
+        "country": "LV",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 4.92,
+        "known_share_pct": 21.38,
+        "total_share_pct": 20.33
+      },
+      {
+        "country": "PT",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 6.17,
+        "known_share_pct": 30.67,
+        "total_share_pct": 28.78
+      },
+      {
+        "country": "IE",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 7.53,
+        "known_share_pct": 36.24,
+        "total_share_pct": 33.51
+      },
+      {
+        "country": "LU",
+        "leading_category": "DEV_5",
+        "unknown_share_pct": 9.32,
+        "known_share_pct": 21.5,
+        "total_share_pct": 19.49
+      },
+      {
+        "country": "BE",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 10.6,
+        "known_share_pct": 30.06,
+        "total_share_pct": 26.87
+      },
+      {
+        "country": "FI",
+        "leading_category": "DEV_3",
+        "unknown_share_pct": 14.09,
+        "known_share_pct": 25.2,
+        "total_share_pct": 21.65
+      },
+      {
+        "country": "DE",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 18.45,
+        "known_share_pct": 41.02,
+        "total_share_pct": 33.45
+      },
+      {
+        "country": "NO",
+        "leading_category": "DEV_4",
+        "unknown_share_pct": 19.18,
+        "known_share_pct": 38.29,
+        "total_share_pct": 30.95
+      }
+    ],
+    "median_known_pct": 35.34,
+    "median_total_pct": 32.91
+  },
+  "captions_file": "figure_captions.md",
+  "asserts": {
+    "main_countries": 22,
+    "excluded_countries": 9,
+    "country_years": 335,
+    "excluded_2020_country_years": 30,
+    "pooled_country_years": 305,
+    "dev4_median_known_pct": 33.88,
+    "dev4_median_total_pct": 31.66,
+    "median_leading_known_pct": 35.34,
+    "median_leading_total_pct": 32.91,
+    "unknown_2023_median_pct": 3.56
+  }
+}
